@@ -36,8 +36,8 @@ long long ans(std::string input) {
 }
 
 int main() {
-  int test = ans("./test01.txt");
-  int count = ans("./input01.txt");
+  int test = ans("./tests/test01.txt");
+  int count = ans("./inputs/input01.txt");
 
   return 0;
 }
